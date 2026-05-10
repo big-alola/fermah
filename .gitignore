@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# next.js
+.next/
+out/
+build/
+
+# env files — never commit secrets
+.env
+.env.local
+.env.*.local
+
+# rust
+circuit/target/
+
+# hardhat
+artifacts/
+cache/
+typechain-types/
+
+# misc
+.DS_Store
+*.log
